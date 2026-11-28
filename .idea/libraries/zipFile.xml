@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="zipFile">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/Lost-and-Found-Systemzip/zipFile.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
